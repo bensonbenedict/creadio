@@ -1,16 +1,47 @@
-# creadio
+## Project Overview
 
-A new Flutter project.
+- **Project Title:** CreoKonnect  
+- A niche, project-based marketplace designed to connect content creators with creative agencies and freelancers worldwide.  
+- Addresses challenges in the creator economy such as:  
+  - Difficulty in finding skilled and reliable professionals  
+  - Inefficient client acquisition methods like cold outreach  
+  - Lack of a centralized collaboration platform  
 
-## Getting Started
+## Key Objectives
 
-This project is a starting point for a Flutter application.
+- Enable content creators to outsource tasks efficiently  
+- Help agencies and freelancers discover quality projects  
+- Create a streamlined ecosystem for creator–provider collaboration  
+- Improve project management and communication processes  
 
-A few resources to get you started if this is your first Flutter project:
+## Core Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Dual-user role system:  
+  - **Creator**  
+  - **Provider (Agency/Freelancer)**  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Project posting module allowing creators to:  
+  - Define project requirements  
+  - Set budgets  
+  - Specify deadlines  
+
+- Filterable job feed for providers  
+- Application system for project participation  
+- In-app messaging for direct communication  
+- Subscription model for agencies  
+
+## Technology Stack
+
+- **Frontend:** Flutter  
+- **Platforms:** Android & iOS  
+- **Backend:** Supabase  
+- **Database Management:** Supabase Database  
+- **Authentication:** Supabase Authentication  
+- **Payment Gateway:** Stripe  
+
+## Expected Impact
+
+- Simplifies outsourcing for content creators  
+- Enhances client acquisition for agencies and freelancers  
+- Creates a centralized platform for project-based collaboration  
+- Provides a practical solution to real-world creator economy challenges
